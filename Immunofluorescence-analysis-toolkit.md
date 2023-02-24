@@ -1,4 +1,3 @@
-# Immunofluorescence analysis toolkit
 This repository contains MATLAB tools for quantitative analysis of microscopy images.
 Specifically, it contains functions, classes, and scripts to quantify immunofluorescence staining for specific cells and structures.
 Although this code has been optimized for the needs of a Neuroscience lab, it can in principle support a larger variety of use cases.
