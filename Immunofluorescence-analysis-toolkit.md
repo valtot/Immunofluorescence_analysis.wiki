@@ -11,3 +11,4 @@ The measurements currently under development are the following:
 The code has been written and validated in Matlab 2022b.
 Some of the functions require additional Matlab packages:
 * Computer Vision Toolbox
+* Curve Fitting Toolbox
